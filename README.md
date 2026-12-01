@@ -5,6 +5,15 @@
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=seraphicwolf&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+    <a href="https://modrinth.com/user/VNull">
+      <img src="https://img.shields.io/badge/Modrinth-VNull-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth" />
+    </a>
+    <a href="https://seraphicwolf.itch.io/">
+      <img src="https://img.shields.io/badge/Itch.io-Games-FA5C5C?style=flat-square&logo=itch.io&logoColor=white" alt="Itch.io" />
+    </a>
+    <a href="https://vnull.cfd">
+      <img src="https://img.shields.io/badge/Portfolio-Website-38B2AC?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    </a>
     <a href="https://twitter.com/nullifiedwolf">
       <img src="https://img.shields.io/badge/Twitter-@nullifiedwolf-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" />
     </a>
@@ -54,19 +63,4 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
-
----
-
-### 📊 GitHub Stats & Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=seraphicwolf&theme=onedark&no-frame=true&margin-w=10" alt="Trophies" />
-  </a>
-  <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api?username=seraphicwolf&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seraphicwolf&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+  <img src="
